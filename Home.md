@@ -14,7 +14,7 @@ or open a labrad connection:
 
 `cxn`
 
-The output of "cxn" should list "node_yeelmo" amongst its available servers.
+The output of `cxn` should list "node_yeelmo" amongst its available servers.
 
 Once you have verified yeelmo is alive, we need to start the various servers (`python server.py`) that enable us to talk to our hardware.
 
@@ -23,3 +23,16 @@ Once you have verified yeelmo is alive, we need to start the various servers (`p
 3) Sequencer on yeelmo. `/labrad_tools.common/sequencer/`
 4) Conductor on yeelmo. `/labrad_tools.common/conductor/`
 
+If the conductor does not throw a fit when run, you are almost ready to go!
+
+Before running the day's data there are two bookkeeping things to take care of. First, you should go to the J drive and copy the previous day's folders in "/media/j/notebooks/" and "media/j/scripts/" into a folder with today's date as the name in YYYYMMDD format. Next, navigate to the "defaults.py" file in todsy's "scripts" folder and update the variable "today" with the date to match the folder name (YYYYMMDD format). 
+
+You are now set up to run.
+
+In the case of emergency, the nuclear option can be taken you can restart the labrad servers:
+
+`sudo systemctl restart labrad-manager.service'
+
+`sudo systemctl restart labrad-node.service'
+
+Then start from the top :)

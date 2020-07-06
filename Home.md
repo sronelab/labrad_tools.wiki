@@ -2,11 +2,14 @@ Welcome to the Sr1 labrad_tools wiki!
 
 To get started, let's list the basic servers that you need to have running to run the machine.
 
-First, make sure that yeelmo is alive. You can either ssh into yeelmo, "ssh srgang@yeelmo.colorado.edu" (shortcut "elmo" on yebigbird), or open a labrad connection:
+First, make sure that yeelmo is alive. You can either ssh into yeelmo (shortcut "elmo" on yebigbird):
+ssh srgang@yeelmo.colorado.edu 
 
-import labrad
-cxn = labrad.connect()
-cxn
+or open a labrad connection:
+
+`import labrad`
+`cxn = labrad.connect()`
+`cxn`
 
 The output of "cxn" should list "node_yeelmo" amongst it's available servers.
 

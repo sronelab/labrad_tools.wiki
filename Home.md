@@ -31,8 +31,8 @@ You are now set up to run.
 
 In the case of emergency, the nuclear option can be taken you can restart the labrad servers:
 
-`sudo systemctl restart labrad-manager.service'
+`sudo systemctl restart labrad-manager.service`
 
-`sudo systemctl restart labrad-node.service'
+`sudo systemctl restart labrad-node.service`
 
 Then start from the top :)

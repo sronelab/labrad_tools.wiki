@@ -25,7 +25,7 @@ Once you have verified yeelmo is alive, we need to start the various servers (`p
 
 If the conductor does not throw a fit when run, you are almost ready to go!
 
-Before running the day's data there are two bookkeeping things to take care of. First, you should go to the J drive and copy the previous day's folders in "/media/j/notebooks/" and "media/j/scripts/" into a folder with today's date as the name in YYYYMMDD format. Next, navigate to the "defaults.py" file in todsy's "scripts" folder and update the variable "today" with the date to match the folder name (YYYYMMDD format). 
+Before running the day's data there are two bookkeeping things to take care of. First, you should go to the J drive and copy the previous day's folders in "/media/j/notebooks/" and "media/j/scripts/" into a folder with today's date as the name in YYYYMMDD format. Next, navigate to the "defaults.py" file in today's "scripts" folder and update the variable "today" with the date to match the folder name (YYYYMMDD format). 
 
 You are now set up to run.
 
